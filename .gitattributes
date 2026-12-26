@@ -1,0 +1,15 @@
+# Text is stored normalised (LF) in the repository and checked out with CRLF,
+# so the result does not depend on each machine's core.autocrlf.
+* text=auto eol=crlf
+
+# Payloads that must be preserved byte for byte
+*.png  binary
+*.jpg  binary
+*.jpeg binary
+*.gif  binary
+*.bmp  binary
+*.pdf  binary
+*.zip  binary
+*.7z   binary
+*.wav  binary
+*.mp3  binary

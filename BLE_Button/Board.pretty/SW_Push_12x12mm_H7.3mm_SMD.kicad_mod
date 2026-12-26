@@ -1,0 +1,340 @@
+(footprint "SW_Push_12x12mm_H7.3mm_SMD"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Tactile switch 12 x 12 mm, height 7.3 mm, square 3.8 mm plunger for a key top, gull wing, HX 12x12x7.3TPFT-B (LCSC C36498966); pads lengthened for a soldering iron; 3D: C&K PTS125 of the same size with the Omron B32-1610 key top")
+	(tags "button tactile SMD 12x12")
+	(property "Reference" "REF**"
+		(at 0 -7.4 0)
+		(layer "F.SilkS")
+		(uuid "2b2c3dae-8455-5807-9d52-bb542970665f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "SW_Push_12x12mm_H7.3mm_SMD"
+		(at 0 7.6 0)
+		(layer "F.Fab")
+		(uuid "27e75e5b-45ad-51f1-8ab5-90bae6e19d6e")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "80f2d5b4-7183-508d-8e84-3c7f71b73860")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "4dc6b24d-bc8a-5167-a618-51e9924c1a7c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers yes)
+	(fp_line
+		(start -6.11 -6.11)
+		(end 6.11 -6.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "eed9ea87-2fe5-5e25-a974-03bfdc39426b")
+	)
+	(fp_line
+		(start -6.11 -3.7)
+		(end -6.11 -6.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "8634f5a7-7d4c-5958-8a24-6113fbd28eee")
+	)
+	(fp_line
+		(start -6.11 -1.3)
+		(end -6.11 1.3)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "102ffa28-09ff-528a-bb88-99b7c7bc37d7")
+	)
+	(fp_line
+		(start -6.11 3.7)
+		(end -6.11 6.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "06b396e1-8e41-5250-aa04-fdad9b0e9e8f")
+	)
+	(fp_line
+		(start -6.11 6.11)
+		(end 6.11 6.11)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "adf05449-b361-5891-94a1-0baf77196c59")
+	)
+	(fp_line
+		(start 6.11 -6.11)
+		(end 6.11 -3.7)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "1a8691e7-f4d5-5b52-86b0-abf6f7a47880")
+	)
+	(fp_line
+		(start 6.11 -1.3)
+		(end 6.11 1.3)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "048e4762-371d-58d7-bb44-32f8ba2d94a9")
+	)
+	(fp_line
+		(start 6.11 6.11)
+		(end 6.11 3.7)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "43d42784-eaf2-515b-bff7-3316cdc446c7")
+	)
+	(fp_line
+		(start -8.65 -3.55)
+		(end -6.25 -3.55)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "a4a0926e-8550-57e2-848f-dea1ad417078")
+	)
+	(fp_line
+		(start -8.65 3.55)
+		(end -8.65 -3.55)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "09a0ebe6-63a6-59a6-8676-c5c991913138")
+	)
+	(fp_line
+		(start -6.25 -6.25)
+		(end 6.25 -6.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "0b3bf8c8-fcfd-588c-8415-5996f5a7b936")
+	)
+	(fp_line
+		(start -6.25 -3.55)
+		(end -6.25 -6.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "98fd1070-4b2e-5ca6-a3e6-3624d763ce47")
+	)
+	(fp_line
+		(start -6.25 3.55)
+		(end -8.65 3.55)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "bcd8b6f6-93ce-55ca-898c-5be0ad8901fc")
+	)
+	(fp_line
+		(start -6.25 6.25)
+		(end -6.25 3.55)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "69ad26a0-6d5a-5c22-8af5-d0e75d59af5a")
+	)
+	(fp_line
+		(start 6.25 -6.25)
+		(end 6.25 -3.55)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "3f499ba1-15eb-5722-949a-49142a849cb6")
+	)
+	(fp_line
+		(start 6.25 -3.55)
+		(end 8.65 -3.55)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "b5a62a47-f039-51f1-a8e7-a922bda4dd0c")
+	)
+	(fp_line
+		(start 6.25 3.55)
+		(end 6.25 6.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "5aff791f-2490-5c5c-ab5e-d9d7171dbbe6")
+	)
+	(fp_line
+		(start 6.25 6.25)
+		(end -6.25 6.25)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "57ce2be9-7ab5-5436-a66b-4fe855f0d50f")
+	)
+	(fp_line
+		(start 8.65 -3.55)
+		(end 8.65 3.55)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "33745625-8e3f-50b5-b3a7-426551f70f14")
+	)
+	(fp_line
+		(start 8.65 3.55)
+		(end 6.25 3.55)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "a5112305-3d16-5e3d-99fd-d9d4a276d4d0")
+	)
+	(fp_rect
+		(start -6 -6)
+		(end 6 6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "1743f898-4110-5b58-bc8c-30a1fe93c1b5")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 4.75 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "74b309e9-76dc-557f-ae85-b7e3537029bf")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "f2ac380b-189d-5652-80d3-7b5eea6c3299")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd roundrect
+		(at -7.2 -2.5)
+		(size 2.4 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.125)
+		(uuid "6f887516-7799-54df-974c-90de07fc7b51")
+	)
+	(pad "1" smd roundrect
+		(at 7.2 -2.5)
+		(size 2.4 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.125)
+		(uuid "6e0688aa-5630-5e6c-ab29-396dcceb4e9c")
+	)
+	(pad "2" smd roundrect
+		(at -7.2 2.5)
+		(size 2.4 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.125)
+		(uuid "b5707f5d-e9d0-5d5d-bf9b-56ffdcb04f86")
+	)
+	(pad "2" smd roundrect
+		(at 7.2 2.5)
+		(size 2.4 1.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.125)
+		(uuid "6ca8a0cf-163c-50ae-9888-c5f2c24e7cc7")
+	)
+	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Button_Switch_SMD.3dshapes/SW_Push_1P1T_NO_CK_PTS125Sx73SMTR.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+	(model "${KIPRJMOD}/Board.3dshapes/Omron_B32-1610.step"
+		(offset
+			(xyz 0 0 4.5)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

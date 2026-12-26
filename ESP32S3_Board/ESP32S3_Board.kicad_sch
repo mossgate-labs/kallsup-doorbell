@@ -1,0 +1,273 @@
+(kicad_sch
+	(version 20260101)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "ebe50964-0325-5f7e-86aa-daccbc97d278")
+	(paper "A4")
+	(title_block
+		(title "Doorbell main board with ESP32-S3 or ESP32-S31")
+		(date "2026-12-24")
+		(rev "0.9")
+		(comment 1 "Prototype 0.9: not tested on hardware yet")
+		(comment 2 "Side F factory-assembled except J102; 20 side-B parts hand-soldered")
+		(comment 3 "Wires of the cut-off microphone strip are hand-soldered")
+	)
+	(lib_symbols)
+	(text "USB: POWER port J101, host port J102, power switches, USB switch"
+		(exclude_from_sim no)
+		(at 26.67 38.1 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "2dabb0f3-88bf-5d9c-aab3-7a685284d004")
+	)
+(text "J101, J102 — USB-C;\nU101, U204 TPS2553 — 5 V to J102;\nU102 FSUSB42 — USB switch;\nSRV05-4, TVS protection" (exclude_from_sim no) (at 26.67 43.18 0) (effects (font (size 1.27 1.27)) (justify left top)) (uuid "d611b60a-978d-57a8-84f9-cbd93a33bf05"))
+	(text "Power: battery, protection, charging, VSYS"
+		(exclude_from_sim no)
+		(at 116.84 38.1 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "137fe00b-cc7c-5932-9189-11191163d841")
+	)
+(text "J201 — 1S battery;\nU201 DW01A + Q201 HJ8205 — protection;\nU202 TP4056 — charger;\nD201, Q203 — VSYS: external supply or battery" (exclude_from_sim no) (at 116.84 43.18 0) (effects (font (size 1.27 1.27)) (justify left top)) (uuid "f1a36659-366d-5600-b610-563790d556f9"))
+	(text "ESP32-S31 or ESP32-S3, buttons, LED, bell push input, UART"
+		(exclude_from_sim no)
+		(at 26.67 87.63 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "916e8aa0-2a7d-5422-b746-8405e5e54b60")
+	)
+(text "U301 ESP32-S31-WROOM-1-N16R16V\nor ESP32-S3-WROOM-1-N8R2;\nbuttons RESET, S1/BOOT, S2; RGB LED;\nJ301 — bell push; J302 — UART;\nJ303 — clock ring, power and data" (exclude_from_sim no) (at 26.67 92.71 0) (effects (font (size 1.27 1.27)) (justify left top)) (uuid "42907b3b-d21b-55c6-b489-7fa7e0d5d427"))
+	(text "Audio: amplifier, microphones; microSD"
+		(exclude_from_sim no)
+		(at 116.84 87.63 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "27ff3325-4191-5d9d-9f9a-2596ae424efb")
+	)
+	(text "U402 AW88298 — amplifier; U401 ME6211 — 1.8 V;\nJ403 — PDM microphone strip; J402 — microSD;\nQ401 — 3V3_SW power switch"
+		(exclude_from_sim no)
+		(at 116.84 92.71 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left top)
+		)
+		(uuid "daa73f9f-0692-5ef7-9f43-c385abc34e1a")
+	)
+(text "Doorbell main board: ESP32-S31-WROOM-1-N16R16V or ESP32-S3-WROOM-1-N8R2, USB-C POWER port J101 (PD 12 V or 5 V, firmware upload),\nUSB-C host port J102 (USB host and 5 V up to 1.5 A), 1S battery with charger (protection on board),\nAW88298 amplifier with built-in boost converter, connector for the strip with two PDM microphones, microSD, bell push input.\nSheets are connected by global labels and power symbols.\nDescription, GPIO table and parts list: README.md in this folder." (exclude_from_sim no) (at 25.4 129.54 0) (effects (font (size 1.524 1.524)) (justify left top)) (uuid "66e21c6a-5b14-518c-889b-31e88c355ece"))
+	(sheet
+		(at 25.4 35.56)
+		(size 74.93 30.48)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "cd71e300-a345-5b95-afb4-6fc5c5b0b377")
+		(property "Sheetname" "USB"
+			(at 25.4 34.8484 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "usb.kicad_sch"
+			(at 25.4 65.3546 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "ESP32S3_Board"
+				(path "/ebe50964-0325-5f7e-86aa-daccbc97d278"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 115.57 35.56)
+		(size 74.93 30.48)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "541537d3-d3ae-5bee-9f59-cde56745b027")
+		(property "Sheetname" "Power"
+			(at 115.57 34.8484 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "power.kicad_sch"
+			(at 115.57 65.3546 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "ESP32S3_Board"
+				(path "/ebe50964-0325-5f7e-86aa-daccbc97d278"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 25.4 85.09)
+		(size 74.93 30.48)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "c96c33c6-e60f-592f-85ab-54d6a8b2fa22")
+		(property "Sheetname" "MCU"
+			(at 25.4 84.3784 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "mcu.kicad_sch"
+			(at 25.4 116.1546 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "ESP32S3_Board"
+				(path "/ebe50964-0325-5f7e-86aa-daccbc97d278"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 115.57 85.09)
+		(size 74.93 30.48)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "27f111b6-c3bc-5122-99aa-d1d704bb03fa")
+		(property "Sheetname" "Audio_SD"
+			(at 115.57 84.3784 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.524 1.524)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "audio_sd.kicad_sch"
+			(at 115.57 116.1546 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "ESP32S3_Board"
+				(path "/ebe50964-0325-5f7e-86aa-daccbc97d278"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+(sheet (at 201.93 35.56) (size 69.85 30.48) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (stroke (width 0.1524) (type solid)) (fill (color 0 0 0 0)) (uuid "ebe60433-c085-5dac-8228-6ba3bc390a91") (property "Sheetname" "DC_DC" (at 201.93 34.85 0) (effects (font (size 1.5 1.5)) (justify left bottom))) (property "Sheetfile" "dc_dc.kicad_sch" (at 201.93 66.5 0) (effects (font (size 1.27 1.27)) (justify left top))) (instances (project "ESP32S3_Board" (path "/ebe50964-0325-5f7e-86aa-daccbc97d278" (page "6")))))
+(text "USB PD 12 V → 5 V / 5 A\nUSB 5 V → 5 V / 2.6 A\nVSYS → 3.3 V\nClock ring supply" (exclude_from_sim no) (at 204 40 0) (effects (font (size 1.5 1.5)) (justify left top)) (uuid "73540177-d4a4-58dd-a562-0fa7ef3c35e9"))
+(sheet (at 201.93 85.09) (size 69.85 30.48) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (stroke (width 0.1524) (type solid)) (fill (color 0 0 0 0)) (uuid "46a4ee18-a04b-56ef-b773-ef77b12bf398") (property "Sheetname" "Mic_Strip" (at 201.93 84.38 0) (effects (font (size 1.5 1.5)) (justify left bottom))) (property "Sheetfile" "mic_strip.kicad_sch" (at 201.93 116.03 0) (effects (font (size 1.27 1.27)) (justify left top))) (instances (project "ESP32S3_Board" (path "/ebe50964-0325-5f7e-86aa-daccbc97d278" (page "7")))))
+(text "U403, U404 — PDM microphones on the strip;\nthe strip hangs on break-off tabs and is cut off;\nJ404 — cable pads to J403" (exclude_from_sim no) (at 204 92.71 0) (effects (font (size 1.27 1.27)) (justify left top)) (uuid "1d34fb9a-8cb2-5b2b-aede-bef949d996c5"))
+)

@@ -1,0 +1,149 @@
+(footprint "LED_RGB_1615_TJ-S1615SW6TGLCCSRGB"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "RGB LED 1.6x1.5x0.6 mm, TOGIALED TJ-S1615SW6TGLCCSRGB-A5, LCSC C273611; Device:LED_RGBK pads 1 R, 2 G, 3 B, 4 K correspond to package pins 3, 1, 2, 4; dot at common cathode")
+	(tags "LED RGB 1615")
+	(property "Reference" "REF**"
+		(at 0 -1.8 0)
+		(layer "F.SilkS")
+		(uuid "a8ef201b-9003-4d61-919d-f6be3acaec40")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "LED RGB"
+		(at 0 1.8 0)
+		(layer "F.Fab")
+		(uuid "13026c26-fa05-4eb6-b903-6b3a6f24f42b")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9f5da0be-5798-4e7e-89b2-9822468cfb28")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.1905)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "fab70936-1d07-4d97-8cb6-d8cda75d17e7")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.1905)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -0.8 -0.75)
+		(end 0.8 0.75)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "b6f2cdeb-d529-43df-8369-438e07d96ea6")
+	)
+	(fp_rect
+		(start -1.75 -1)
+		(end 1.75 1)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "9be75249-8220-4f9d-a3e9-996eb7e4d4f9")
+	)
+	(fp_line
+		(start -0.5 -0.95)
+		(end 0.5 -0.95)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0e16741a-0bb9-4c28-a36a-0e035983e869")
+	)
+	(fp_line
+		(start -0.5 0.95)
+		(end 0.5 0.95)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "1a71823c-d5fc-465f-9e2b-33c6de49a9fa")
+	)
+	(fp_circle
+		(center -1.75 -0.45)
+		(end -1.6 -0.45)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "fcc2db6a-71be-4d3a-92b7-2afcc6ef1cc8")
+	)
+	(pad "1" smd roundrect
+		(at 0.95 -0.45)
+		(size 1.1 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "1f2af79b-c1f9-4448-93f1-06abe942a084")
+	)
+	(pad "2" smd roundrect
+		(at -0.95 0.45)
+		(size 1.1 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "056e830d-4c85-490b-adbb-5241d1fb9ab0")
+	)
+	(pad "3" smd roundrect
+		(at 0.95 0.45)
+		(size 1.1 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "ce694afb-7792-487f-b052-96c7d9bc2e5b")
+	)
+	(pad "4" smd roundrect
+		(at -0.95 -0.45)
+		(size 1.1 0.6)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(roundrect_rratio 0.25)
+		(uuid "d63f6ff7-7a35-43d7-815a-6c5ed3cc139e")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/Board.3dshapes/LED_RGB_1615.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

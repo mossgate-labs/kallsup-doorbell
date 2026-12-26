@@ -1,0 +1,1943 @@
+(kicad_sch (version 20260101) (generator "eeschema") (generator_version "10.0") (uuid "7b94afb5-ae38-538d-99ae-45f1d9940394") (paper "A4") (title_block (title "BLE bell push: PB-03F, CR2450") (date "2026-12-12") (rev "0.1")
+ (comment 1 "Draft: board not manufactured yet, firmware pending")
+ (comment 2 "All parts hand-soldered, LCSC part numbers in the LCSC field"))
+(lib_symbols
+(symbol "Device:Battery_Cell"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "BT"
+			(at 2.54 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Battery_Cell"
+			(at 2.54 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 1.524 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 1.524 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Single-cell battery"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "V"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Type" "DC"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=+ 2=-"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "battery cell"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "Battery_Cell_0_1"
+			(rectangle
+				(start -2.286 1.778)
+				(end 2.286 1.524)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(rectangle
+				(start -1.524 1.016)
+				(end 1.524 0.508)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 1.778) (xy 0 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 0.762) (xy 0 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.762 3.048) (xy 1.778 3.048)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 3.556) (xy 1.27 2.54)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "Battery_Cell_1_1"
+			(pin passive line
+				(at 0 5.08 270)
+				(length 2.54)
+				(name "+"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -2.54 90)
+				(length 2.54)
+				(name "-"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Transistor_FET:AO3401A"
+		(pin_names
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "Q"
+			(at 5.08 1.905 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "AO3401A"
+			(at 5.08 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 5.08 -1.905 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify left)
+			)
+		)
+		(property "Datasheet" "http://www.aosmd.com/pdfs/datasheet/AO3401A.pdf"
+			(at 5.08 -3.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Description" "-4.0A Id, -30V Vds, P-Channel MOSFET, SOT-23"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "P-Channel MOSFET"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "SOT?23*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "AO3401A_0_1"
+			(polyline
+				(pts
+					(xy 0.254 1.905) (xy 0.254 -1.905)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.254 0) (xy -2.54 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.762 2.286) (xy 0.762 1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.762 1.778) (xy 3.302 1.778) (xy 3.302 -1.778) (xy 0.762 -1.778)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.762 0.508) (xy 0.762 -0.508)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.762 -1.27) (xy 0.762 -2.286)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 1.651 0)
+				(radius 2.794)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.286 0) (xy 1.27 0.381) (xy 1.27 -0.381) (xy 2.286 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.54 2.54) (xy 2.54 1.778)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 2.54 1.778)
+				(radius 0.254)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(circle
+				(center 2.54 -1.778)
+				(radius 0.254)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.54 -2.54) (xy 2.54 0) (xy 0.762 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.794 -0.508) (xy 2.921 -0.381) (xy 3.683 -0.381) (xy 3.81 -0.254)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 3.302 -0.381) (xy 2.921 0.254) (xy 3.683 0.254) (xy 3.302 -0.381)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "AO3401A_1_1"
+			(pin input line
+				(at -5.08 0 0)
+				(length 2.54)
+				(name "G"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "S"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 2.54 5.08 270)
+				(length 2.54)
+				(name "D"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Board:GND"
+		(power global)
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "#PWR"
+			(at 0 -6.35 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 0 -3.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\", ground. Drawn like the Altium Bar power port"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "global power ground"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "GND_0_1"
+			(polyline
+				(pts
+					(xy 0 0)
+					(xy 0 -2.54)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.27 -2.54)
+					(xy 1.27 -2.54)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "GND_1_1"
+			(pin power_in line
+				(at 0 0 270)
+				(length 0)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "power:PWR_FLAG"
+		(power global)
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "#FLG"
+			(at 0 1.905 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 0 3.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "flag power"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "PWR_FLAG_0_0"
+			(pin power_out line
+				(at 0 0 90)
+				(length 0)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(symbol "PWR_FLAG_0_1"
+			(polyline
+				(pts
+					(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Device:C"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0.254)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "C"
+			(at 0.635 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "C"
+			(at 0.635 -2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 0.9652 -3.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "cap capacitor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "C_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "C_0_1"
+			(polyline
+				(pts
+					(xy -2.032 0.762) (xy 2.032 0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.032 -0.762) (xy 2.032 -0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "C_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 2.794)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Board:PB-03F" (pin_names (offset 1.016)) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (duplicate_pin_numbers_are_jumpers no) (property "Reference" "U" (at -10.16 19.05 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "PB-03F" (at 10.16 19.05 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify right))) (property "Footprint" "Board:Ai-Thinker_PB-03F" (at 0 0 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Datasheet" "https://docs.ai-thinker.com/_media/pb-03f_v1.0.1_specification.pdf" (at 0 0 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Description" "Bluetooth LE module Ai-Thinker PB-03F (PHY6252), PCB antenna, 24 x 16 x 3.1 mm" (at 0 0 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (symbol "PB-03F_0_1" (rectangle (start -10.16 17.78) (end 10.16 -25.4) (stroke (width 0.254) (type default)) (fill (type background)))) (symbol "PB-03F_1_1" (pin power_in line (at -12.7 15.24 0) (length 2.54) (name "VDD" (effects (font (size 1.27 1.27)))) (number "8" (effects (font (size 1.27 1.27))))) (pin bidirectional line (at -12.7 5.08 0) (length 2.54) (name "P14" (effects (font (size 1.27 1.27)))) (number "7" (effects (font (size 1.27 1.27))))) (pin bidirectional line (at -12.7 0 0) (length 2.54) (name "P15" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27))))) (pin bidirectional line (at -12.7 -5.08 0) (length 2.54) (name "P11" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27))))) (pin bidirectional line (at -12.7 -7.62 0) (length 2.54) (name "P31" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27))))) (pin bidirectional line (at -12.7 -10.16 0) (length 2.54) (name "P32" (effects (font (size 1.27 1.27)))) (number "5" (effects (font (size 1.27 1.27))))) (pin bidirectional line (at -12.7 -12.7 0) (length 2.54) (name "P33" (effects (font (size 1.27 1.27)))) (number "6" (effects (font (size 1.27 1.27))))) (pin bidirectional line (at -12.7 -15.24 0) (length 2.54) (name "P16" (effects (font (size 1.27 1.27)))) (number "9" (effects (font (size 1.27 1.27))))) (pin bidirectional line (at -12.7 -17.78 0) (length 2.54) (name "P17" (effects (font (size 1.27 1.27)))) (number "10" (effects (font (size 1.27 1.27))))) (pin bidirectional line (at -12.7 -20.32 0) (length 2.54) (name "P18" (effects (font (size 1.27 1.27)))) (number "11" (effects (font (size 1.27 1.27))))) (pin bidirectional line (at 12.7 15.24 180) (length 2.54) (name "P9/TXD" (effects (font (size 1.27 1.27)))) (number "22" (effects (font (size 1.27 1.27))))) (pin bidirectional line (at 12.7 10.16 180) (length 2.54) (name "P10/RXD" (effects (font (size 1.27 1.27)))) (number "21" (effects (font (size 1.27 1.27))))) (pin bidirectional line (at 12.7 0 180) (length 2.54) (name "P7" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27))))) (pin bidirectional line (at 12.7 -5.08 180) (length 2.54) (name "P0" (effects (font (size 1.27 1.27)))) (number "12" (effects (font (size 1.27 1.27))))) (pin bidirectional line (at 12.7 -7.62 180) (length 2.54) (name "P34" (effects (font (size 1.27 1.27)))) (number "13" (effects (font (size 1.27 1.27))))) (pin bidirectional line (at 12.7 -10.16 180) (length 2.54) (name "P2/SWDIO" (effects (font (size 1.27 1.27)))) (number "16" (effects (font (size 1.27 1.27))))) (pin bidirectional line (at 12.7 -12.7 180) (length 2.54) (name "P3/SWCLK" (effects (font (size 1.27 1.27)))) (number "17" (effects (font (size 1.27 1.27))))) (pin bidirectional line (at 12.7 -15.24 180) (length 2.54) (name "P20" (effects (font (size 1.27 1.27)))) (number "18" (effects (font (size 1.27 1.27))))) (pin bidirectional line (at 12.7 -17.78 180) (length 2.54) (name "P23" (effects (font (size 1.27 1.27)))) (number "19" (effects (font (size 1.27 1.27))))) (pin bidirectional line (at 12.7 -20.32 180) (length 2.54) (name "P24" (effects (font (size 1.27 1.27)))) (number "20" (effects (font (size 1.27 1.27))))) (pin no_connect line (at 12.7 -22.86 180) (length 2.54) (name "NC" (effects (font (size 1.27 1.27)))) (number "14" (effects (font (size 1.27 1.27))))) (pin power_in line (at 0 -27.94 90) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "15" (effects (font (size 1.27 1.27)))))) (embedded_fonts no))
+(symbol "power:VDD"
+		(power global)
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "#PWR"
+			(at 0 -3.81 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "VDD"
+			(at 0 3.556 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"VDD\""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "global power"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "VDD_0_1"
+			(polyline
+				(pts
+					(xy -0.762 1.27) (xy 0 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 2.54) (xy 0.762 1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 0) (xy 0 2.54)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "VDD_1_1"
+			(pin power_in line
+				(at 0 0 90)
+				(length 0)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Device:R"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "R"
+			(at 2.032 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "R"
+			(at 0 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at -1.778 0 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "R res resistor"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "R_*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "R_0_1"
+			(rectangle
+				(start -1.016 -2.54)
+				(end 1.016 2.54)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "R_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 1.27)
+				(name ""
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Switch:SW_Push"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "SW"
+			(at 1.27 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 0 -1.524 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 5.08 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "switch normally-open pushbutton push-button"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "SW_Push_0_1"
+			(circle
+				(center -2.032 0)
+				(radius 0.508)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0 1.27) (xy 0 3.048)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 2.032 0)
+				(radius 0.508)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.54 1.27) (xy -2.54 1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin passive line
+				(at -5.08 0 0)
+				(length 2.54)
+				(name "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 5.08 0 180)
+				(length 2.54)
+				(name "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Device:LED"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(duplicate_pin_numbers_are_jumpers no)
+		(property "Reference" "D"
+			(at 0 2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LED"
+			(at 0 -2.54 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_keywords" "LED diode"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "ki_fp_filters" "LED* LED_SMD:* LED_THT:*"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(symbol "LED_0_1"
+			(polyline
+				(pts
+					(xy -3.048 -0.762) (xy -4.572 -2.286) (xy -3.81 -2.286) (xy -4.572 -2.286) (xy -4.572 -1.524)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.778 -0.762) (xy -3.302 -2.286) (xy -2.54 -2.286) (xy -3.302 -2.286) (xy -3.302 -1.524)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.27 0) (xy 1.27 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.27 -1.27) (xy -1.27 1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "LED_1_1"
+			(pin passive line
+				(at -3.81 0 0)
+				(length 2.54)
+				(name "K"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 3.81 0 180)
+				(length 2.54)
+				(name "A"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Board:Prog_Pads" (pin_names (offset 1.016)) (exclude_from_sim no) (in_bom no) (on_board yes) (in_pos_files yes) (duplicate_pin_numbers_are_jumpers no) (property "Reference" "J" (at -7.62 11.43 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Value" "UART 3V3" (at -7.62 -11.43 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left))) (property "Footprint" "Board:Prog_Pads_1x04_P2.54mm" (at 0 0 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Datasheet" "" (at 0 0 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (property "Description" "Pads for a 3.3 V USB-UART adapter: 3V3, GND, TX, RX of the module" (at 0 0 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (symbol "Prog_Pads_0_1" (rectangle (start -7.62 10.16) (end 0 -10.16) (stroke (width 0.254) (type default)) (fill (type background)))) (symbol "Prog_Pads_1_1" (pin passive line (at -10.16 7.62 0) (length 2.54) (name "3V3" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.27 1.27))))) (pin passive line (at -10.16 2.54 0) (length 2.54) (name "TX" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27))))) (pin passive line (at -10.16 -2.54 0) (length 2.54) (name "RX" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.27 1.27))))) (pin passive line (at -10.16 -7.62 0) (length 2.54) (name "GND" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))) (embedded_fonts no))
+)
+(symbol (lib_id "Device:Battery_Cell") (at 35.56 68.58 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "485b7143-f593-52d1-8efe-0d47e26e66b7")
+(property "Reference" "BT1" (at 39.37 66.04 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Value" "CR2450" (at 39.37 68.58 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Footprint" "Board:BatteryClip_MYOUNG_MY-2450-03" (at 35.56 68.58 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Datasheet" "https://www.lcsc.com/datasheet/C2988622.pdf" (at 35.56 68.58 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Description" "Single-cell battery" (at 35.56 68.58 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "LCSC" "C2988622" (at 35.56 68.58 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Assembly" "Hand" (at 35.56 68.58 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(pin "1" (uuid "bddcfb72-c0fd-5398-a4ea-91428fd5bbcb"))
+(pin "2" (uuid "cefd6631-6ce4-5116-9f76-00547b15fdc0"))
+(instances (project "BLE_Button" (path "/7b94afb5-ae38-538d-99ae-45f1d9940394" (reference "BT1") (unit 1)))))
+(symbol (lib_id "Transistor_FET:AO3401A") (at 55.88 66.04 90) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "294563bd-7c56-5f64-8300-68601b09473f")
+(property "Reference" "Q1" (at 50.8 55.88 90) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify right)))
+(property "Value" "AO3401A" (at 50.8 58.42 90) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify right)))
+(property "Footprint" "Package_TO_SOT_SMD:SOT-23" (at 55.88 66.04 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Datasheet" "http://www.aosmd.com/pdfs/datasheet/AO3401A.pdf" (at 55.88 66.04 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Description" "-4.0A Id, -30V Vds, P-Channel MOSFET, SOT-23" (at 55.88 66.04 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "LCSC" "C15127" (at 55.88 66.04 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Assembly" "Hand" (at 55.88 66.04 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(pin "1" (uuid "2e276b59-8f23-504d-a998-32082aacb075"))
+(pin "2" (uuid "d97d7cd8-13c7-58e1-afd5-168db2c9822f"))
+(pin "3" (uuid "c3a111fa-55ea-5ed2-b8fe-c1a4ee75ed7b"))
+(instances (project "BLE_Button" (path "/7b94afb5-ae38-538d-99ae-45f1d9940394" (reference "Q1") (unit 1)))))
+(symbol (lib_id "Board:GND") (at 35.56 71.12 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "b6d8232d-dd1a-5144-888c-b22bb22020d8")
+(property "Reference" "#PWR01" (at 35.56 71.12 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Value" "GND" (at 35.56 74.93 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Footprint" "" (at 35.56 71.12 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Datasheet" "" (at 35.56 71.12 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Description" "Power symbol creates a global label with name \"GND\", ground. Drawn like the Altium Bar power port" (at 35.56 71.12 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(pin "1" (uuid "1742ffd6-389b-58ee-ab14-1a116a142287"))
+(instances (project "BLE_Button" (path "/7b94afb5-ae38-538d-99ae-45f1d9940394" (reference "#PWR01") (unit 1)))))
+(symbol (lib_id "power:PWR_FLAG") (at 27.94 71.12 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "bc6b3168-e5e3-5d36-809f-674816a71a34")
+(property "Reference" "#FLG02" (at 27.94 71.12 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Value" "PWR_FLAG" (at 27.94 67.31 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Footprint" "" (at 27.94 71.12 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Datasheet" "" (at 27.94 71.12 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Description" "Special symbol for telling ERC where power comes from" (at 27.94 71.12 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(pin "1" (uuid "d9ddecb2-2b95-5a61-808f-c3b9cd0fa27b"))
+(instances (project "BLE_Button" (path "/7b94afb5-ae38-538d-99ae-45f1d9940394" (reference "#FLG02") (unit 1)))))
+(symbol (lib_id "Board:GND") (at 55.88 71.12 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "a77ea41f-070d-5526-a7ef-3560dc6117ea")
+(property "Reference" "#PWR02" (at 55.88 71.12 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Value" "GND" (at 55.88 74.93 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Footprint" "" (at 55.88 71.12 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Datasheet" "" (at 55.88 71.12 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Description" "Power symbol creates a global label with name \"GND\", ground. Drawn like the Altium Bar power port" (at 55.88 71.12 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(pin "1" (uuid "d64ce541-a41b-50ee-a27c-f7b0b021cdb4"))
+(instances (project "BLE_Button" (path "/7b94afb5-ae38-538d-99ae-45f1d9940394" (reference "#PWR02") (unit 1)))))
+(symbol (lib_id "Device:C") (at 73.66 67.31 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "df7d4863-b696-5dc8-8ce3-17e921a73ca2")
+(property "Reference" "C1" (at 76.2 66.04 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Value" "100u" (at 76.2 68.58 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder" (at 73.66 67.31 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Datasheet" "" (at 73.66 67.31 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Description" "Unpolarized capacitor" (at 73.66 67.31 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "LCSC" "C15008" (at 73.66 67.31 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Assembly" "Hand" (at 73.66 67.31 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(pin "1" (uuid "f169fe4a-5053-5038-b24d-f746c8245786"))
+(pin "2" (uuid "09a91b64-3ea3-5691-8a55-c6dad9d3554c"))
+(instances (project "BLE_Button" (path "/7b94afb5-ae38-538d-99ae-45f1d9940394" (reference "C1") (unit 1)))))
+(symbol (lib_id "Board:GND") (at 73.66 71.12 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "c6fba6dc-c6a0-52d8-a9d0-bb2166e5e857")
+(property "Reference" "#PWR03" (at 73.66 71.12 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Value" "GND" (at 73.66 74.93 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Footprint" "" (at 73.66 71.12 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Datasheet" "" (at 73.66 71.12 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Description" "Power symbol creates a global label with name \"GND\", ground. Drawn like the Altium Bar power port" (at 73.66 71.12 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(pin "1" (uuid "151bc132-4c3e-59f5-8d8e-3f201c7bb20d"))
+(instances (project "BLE_Button" (path "/7b94afb5-ae38-538d-99ae-45f1d9940394" (reference "#PWR03") (unit 1)))))
+(symbol (lib_id "Device:C") (at 86.36 67.31 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "437adc18-647c-5489-95af-2537421a86cb")
+(property "Reference" "C2" (at 88.9 66.04 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Value" "100u" (at 88.9 68.58 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Footprint" "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder" (at 86.36 67.31 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Datasheet" "" (at 86.36 67.31 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Description" "Unpolarized capacitor" (at 86.36 67.31 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "LCSC" "C15008" (at 86.36 67.31 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Assembly" "Hand" (at 86.36 67.31 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(pin "1" (uuid "cf809dd6-b36c-5226-98c3-193a26a7146a"))
+(pin "2" (uuid "3373c4b5-0432-5013-a9e1-1ad101a0af99"))
+(instances (project "BLE_Button" (path "/7b94afb5-ae38-538d-99ae-45f1d9940394" (reference "C2") (unit 1)))))
+(symbol (lib_id "Board:GND") (at 86.36 71.12 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "bd54cefe-b0e2-5d68-9b08-cb781e0e0121")
+(property "Reference" "#PWR04" (at 86.36 71.12 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Value" "GND" (at 86.36 74.93 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Footprint" "" (at 86.36 71.12 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Datasheet" "" (at 86.36 71.12 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Description" "Power symbol creates a global label with name \"GND\", ground. Drawn like the Altium Bar power port" (at 86.36 71.12 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(pin "1" (uuid "0208ea4f-3b55-51b3-a63f-c315ddf2b881"))
+(instances (project "BLE_Button" (path "/7b94afb5-ae38-538d-99ae-45f1d9940394" (reference "#PWR04") (unit 1)))))
+(symbol (lib_id "Device:C") (at 99.06 67.31 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "133735e1-0b76-5667-876b-96e85dadd659")
+(property "Reference" "C3" (at 101.6 66.04 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Value" "100n" (at 101.6 68.58 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder" (at 99.06 67.31 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Datasheet" "" (at 99.06 67.31 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Description" "Unpolarized capacitor" (at 99.06 67.31 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "LCSC" "C49678" (at 99.06 67.31 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Assembly" "Hand" (at 99.06 67.31 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(pin "1" (uuid "9b1dbf5d-7bf7-5dca-9916-31bacdb2d638"))
+(pin "2" (uuid "349a723f-3442-5d56-9508-e6e57363beed"))
+(instances (project "BLE_Button" (path "/7b94afb5-ae38-538d-99ae-45f1d9940394" (reference "C3") (unit 1)))))
+(symbol (lib_id "Board:GND") (at 99.06 71.12 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "881a02e5-1fe3-534f-baaf-46ba212d0f4a")
+(property "Reference" "#PWR05" (at 99.06 71.12 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Value" "GND" (at 99.06 74.93 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Footprint" "" (at 99.06 71.12 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Datasheet" "" (at 99.06 71.12 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Description" "Power symbol creates a global label with name \"GND\", ground. Drawn like the Altium Bar power port" (at 99.06 71.12 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(pin "1" (uuid "93f88afc-3879-5763-a610-51ce78180a58"))
+(instances (project "BLE_Button" (path "/7b94afb5-ae38-538d-99ae-45f1d9940394" (reference "#PWR05") (unit 1)))))
+(symbol (lib_id "Board:PB-03F") (at 154.94 78.74 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "95d17e30-5df2-5c9f-ba29-ece5eacd595e")
+(property "Reference" "U1" (at 144.78 59.69 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Value" "PB-03F" (at 149.86 59.69 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Footprint" "Board:Ai-Thinker_PB-03F" (at 154.94 78.74 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Datasheet" "https://docs.ai-thinker.com/_media/pb-03f_v1.0.1_specification.pdf" (at 154.94 78.74 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Description" "Bluetooth LE module Ai-Thinker PB-03F (PHY6252), PCB antenna, 24 x 16 x 3.1 mm" (at 154.94 78.74 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "LCSC" "C2980027" (at 154.94 78.74 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Assembly" "Hand" (at 154.94 78.74 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(pin "8" (uuid "e3a51fa5-7fd0-58b3-9e2f-89fa9dcb7eb4"))
+(pin "7" (uuid "68d62322-1747-5370-a65e-4d79ed3ddebf"))
+(pin "1" (uuid "557fa42f-75d1-5a77-9413-35e5271ca027"))
+(pin "2" (uuid "49d689f2-1353-5a4d-b8c0-bac104fa2bd2"))
+(pin "3" (uuid "3adccb09-5f0f-5dd9-8773-4bd3e269484e"))
+(pin "5" (uuid "d16be37a-22b0-5618-b520-1afedbcc29d8"))
+(pin "6" (uuid "8ac85b48-cdaa-5b46-9cae-18339649f414"))
+(pin "9" (uuid "6fdbb147-37ba-5ada-a886-c3073db2113c"))
+(pin "10" (uuid "24b3fbf2-3b54-5c11-bde4-c44ac1c5c9aa"))
+(pin "11" (uuid "45d64d5b-552d-5773-875b-b0243e72dfb1"))
+(pin "22" (uuid "bfdf055e-7530-53ef-874c-ba364a879b87"))
+(pin "21" (uuid "2c778ec0-b89c-5c86-ab14-66e52f173ce2"))
+(pin "4" (uuid "daedd738-093f-52b4-bc92-e62a981b82f0"))
+(pin "12" (uuid "b938564a-00e0-5aa7-9492-65218773bbff"))
+(pin "13" (uuid "2b989ab8-94e2-5a4a-a4c1-222144024eb1"))
+(pin "16" (uuid "b66a898f-1b8e-5e2f-8dcb-c300b964f0b5"))
+(pin "17" (uuid "06d3d86c-7da0-5155-b430-8eb9ef42dc7a"))
+(pin "18" (uuid "db28f6f5-5f28-5b3e-a4fa-0a0f39f79202"))
+(pin "19" (uuid "e4305922-859f-5198-bf3e-ef8ec28373cc"))
+(pin "20" (uuid "3381c7fc-49d4-5593-9d23-c57714e266bb"))
+(pin "14" (uuid "74e6261a-5259-558e-8725-6b1c21fe04aa"))
+(pin "15" (uuid "663d451f-1fa2-5c19-bffe-5c3b5cf67775"))
+(instances (project "BLE_Button" (path "/7b94afb5-ae38-538d-99ae-45f1d9940394" (reference "U1") (unit 1)))))
+(symbol (lib_id "power:VDD") (at 107.95 63.5 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "1d9123cd-4932-5083-8659-329b516429d1")
+(property "Reference" "#PWR06" (at 107.95 63.5 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Value" "VDD" (at 107.95 59.69 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Footprint" "" (at 107.95 63.5 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Datasheet" "" (at 107.95 63.5 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Description" "Power symbol creates a global label with name \"VDD\"" (at 107.95 63.5 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(pin "1" (uuid "d967e66a-1b90-5036-b12f-ac7d41f87e4e"))
+(instances (project "BLE_Button" (path "/7b94afb5-ae38-538d-99ae-45f1d9940394" (reference "#PWR06") (unit 1)))))
+(symbol (lib_id "power:PWR_FLAG") (at 64.77 63.5 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "a9122720-08df-53cc-973d-841370aa748d")
+(property "Reference" "#FLG01" (at 64.77 63.5 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Value" "PWR_FLAG" (at 64.77 59.69 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Footprint" "" (at 64.77 63.5 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Datasheet" "" (at 64.77 63.5 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Description" "Special symbol for telling ERC where power comes from" (at 64.77 63.5 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(pin "1" (uuid "ef4fbef4-5a0b-53e5-98db-b320ece29e43"))
+(instances (project "BLE_Button" (path "/7b94afb5-ae38-538d-99ae-45f1d9940394" (reference "#FLG01") (unit 1)))))
+(symbol (lib_id "Device:R") (at 132.08 68.58 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "91b87592-45c9-5af8-a954-9d3976def4a1")
+(property "Reference" "R5" (at 134.62 66.04 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Value" "1k" (at 134.62 68.58 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder" (at 132.08 68.58 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Datasheet" "" (at 132.08 68.58 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Description" "Resistor" (at 132.08 68.58 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "LCSC" "C17513" (at 132.08 68.58 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Assembly" "Hand" (at 132.08 68.58 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(pin "1" (uuid "e8ec78f6-ecd5-5623-9f99-97cc4111abcc"))
+(pin "2" (uuid "217536b9-3f67-59fb-afe1-cc42f8e64da5"))
+(instances (project "BLE_Button" (path "/7b94afb5-ae38-538d-99ae-45f1d9940394" (reference "R5") (unit 1)))))
+(symbol (lib_id "Device:R") (at 119.38 71.12 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "a2c63d29-fa38-5dd3-99eb-811b809c2bfb")
+(property "Reference" "R1" (at 121.92 69.85 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Value" "1M" (at 121.92 72.39 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder" (at 119.38 71.12 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Datasheet" "" (at 119.38 71.12 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Description" "Resistor" (at 119.38 71.12 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "LCSC" "C17514" (at 119.38 71.12 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Assembly" "Hand" (at 119.38 71.12 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(pin "1" (uuid "5a51ff86-b240-54f2-b28e-4866ce116233"))
+(pin "2" (uuid "ad343a62-b542-5e59-ab33-affe9fbe1ce1"))
+(instances (project "BLE_Button" (path "/7b94afb5-ae38-538d-99ae-45f1d9940394" (reference "R1") (unit 1)))))
+(symbol (lib_id "Device:C") (at 104.14 82.55 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "95e8d3a5-07d2-5430-ba3a-982e29f6fa18")
+(property "Reference" "C4" (at 106.68 81.28 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Value" "10n" (at 106.68 83.82 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Footprint" "Capacitor_SMD:C_0805_2012Metric_Pad1.18x1.45mm_HandSolder" (at 104.14 82.55 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Datasheet" "" (at 104.14 82.55 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Description" "Unpolarized capacitor" (at 104.14 82.55 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "LCSC" "C1710" (at 104.14 82.55 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Assembly" "Hand" (at 104.14 82.55 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(pin "1" (uuid "e177f879-cda2-5515-8e04-4616d0a63795"))
+(pin "2" (uuid "aa9af694-9ea7-5916-bc98-5fcbe17e7200"))
+(instances (project "BLE_Button" (path "/7b94afb5-ae38-538d-99ae-45f1d9940394" (reference "C4") (unit 1)))))
+(symbol (lib_id "Board:GND") (at 104.14 86.36 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "75591303-cec2-59aa-9ece-975ad1c76caf")
+(property "Reference" "#PWR08" (at 104.14 86.36 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Value" "GND" (at 104.14 90.17 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Footprint" "" (at 104.14 86.36 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Datasheet" "" (at 104.14 86.36 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Description" "Power symbol creates a global label with name \"GND\", ground. Drawn like the Altium Bar power port" (at 104.14 86.36 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(pin "1" (uuid "4e1ee67b-b9dd-5182-9b23-6d6617748eff"))
+(instances (project "BLE_Button" (path "/7b94afb5-ae38-538d-99ae-45f1d9940394" (reference "#PWR08") (unit 1)))))
+(symbol (lib_id "Switch:SW_Push") (at 88.9 83.82 90) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "eb55efc1-1c9f-513d-b8ee-fd0db7b43e5e")
+(property "Reference" "SW1" (at 92.71 82.55 90) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify right)))
+(property "Value" "12x12x7.3" (at 92.71 85.09 90) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify right)))
+(property "Footprint" "Board:SW_Push_12x12mm_H7.3mm_SMD" (at 88.9 83.82 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Datasheet" "https://www.lcsc.com/datasheet/C36498966.pdf" (at 88.9 83.82 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Description" "Push button switch, generic, two pins" (at 88.9 83.82 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "LCSC" "C36498966" (at 88.9 83.82 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Assembly" "Hand" (at 88.9 83.82 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(pin "1" (uuid "fe199197-581e-5b1e-b488-8495f7711832"))
+(pin "2" (uuid "0be8c52f-2ccc-5a0c-853e-c7c3b83de042"))
+(instances (project "BLE_Button" (path "/7b94afb5-ae38-538d-99ae-45f1d9940394" (reference "SW1") (unit 1)))))
+(symbol (lib_id "Board:GND") (at 88.9 88.9 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "5787166d-6bf1-5145-9f68-9a80c8ca7b66")
+(property "Reference" "#PWR09" (at 88.9 88.9 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Value" "GND" (at 88.9 92.71 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Footprint" "" (at 88.9 88.9 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Datasheet" "" (at 88.9 88.9 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Description" "Power symbol creates a global label with name \"GND\", ground. Drawn like the Altium Bar power port" (at 88.9 88.9 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(pin "1" (uuid "62606df1-3666-5564-952b-770bf34a73a4"))
+(instances (project "BLE_Button" (path "/7b94afb5-ae38-538d-99ae-45f1d9940394" (reference "#PWR09") (unit 1)))))
+(symbol (lib_id "Board:GND") (at 154.94 106.68 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "068a538f-b122-5412-b396-71cac7636288")
+(property "Reference" "#PWR10" (at 154.94 106.68 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Value" "GND" (at 154.94 110.49 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Footprint" "" (at 154.94 106.68 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Datasheet" "" (at 154.94 106.68 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Description" "Power symbol creates a global label with name \"GND\", ground. Drawn like the Altium Bar power port" (at 154.94 106.68 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(pin "1" (uuid "53dc15d3-c7c5-5c65-b471-549b34898761"))
+(instances (project "BLE_Button" (path "/7b94afb5-ae38-538d-99ae-45f1d9940394" (reference "#PWR10") (unit 1)))))
+(symbol (lib_id "Device:R") (at 179.07 78.74 90) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "63e7c098-1550-53eb-8c55-4c666ad12888")
+(property "Reference" "R2" (at 175.26 76.2 90) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify right)))
+(property "Value" "330" (at 180.34 76.2 90) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify right)))
+(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder" (at 179.07 78.74 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Datasheet" "" (at 179.07 78.74 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Description" "Resistor" (at 179.07 78.74 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "LCSC" "C17630" (at 179.07 78.74 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Assembly" "Hand" (at 179.07 78.74 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(pin "1" (uuid "80941390-7c7b-54e2-a827-abab447cffe5"))
+(pin "2" (uuid "651fee96-800e-56c8-b4e7-4d68bc8ddf18"))
+(instances (project "BLE_Button" (path "/7b94afb5-ae38-538d-99ae-45f1d9940394" (reference "R2") (unit 1)))))
+(symbol (lib_id "Device:LED") (at 193.04 83.82 90) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "331c2aa6-22da-5cc5-9ebd-14c7bee650b6")
+(property "Reference" "D1" (at 195.58 82.55 90) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify right)))
+(property "Value" "red" (at 195.58 85.09 90) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify right)))
+(property "Footprint" "LED_SMD:LED_0805_2012Metric_Pad1.15x1.40mm_HandSolder" (at 193.04 83.82 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Datasheet" "" (at 193.04 83.82 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Description" "Light emitting diode" (at 193.04 83.82 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "LCSC" "C84256" (at 193.04 83.82 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Assembly" "Hand" (at 193.04 83.82 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(pin "1" (uuid "0c210ab6-7b4f-5e2a-8ddb-33539e0b63a4"))
+(pin "2" (uuid "1bd39cfb-3c69-5bb6-81f1-f6d3846af893"))
+(instances (project "BLE_Button" (path "/7b94afb5-ae38-538d-99ae-45f1d9940394" (reference "D1") (unit 1)))))
+(symbol (lib_id "Board:GND") (at 193.04 87.63 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "90da5f4a-258e-5a74-aff6-b6d0d6b1f381")
+(property "Reference" "#PWR11" (at 193.04 87.63 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Value" "GND" (at 193.04 91.44 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Footprint" "" (at 193.04 87.63 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Datasheet" "" (at 193.04 87.63 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Description" "Power symbol creates a global label with name \"GND\", ground. Drawn like the Altium Bar power port" (at 193.04 87.63 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(pin "1" (uuid "ea714ce7-5836-599a-a604-4b216ff493d8"))
+(instances (project "BLE_Button" (path "/7b94afb5-ae38-538d-99ae-45f1d9940394" (reference "#PWR11") (unit 1)))))
+(symbol (lib_id "Board:Prog_Pads") (at 218.44 66.04 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom no) (on_board yes) (in_pos_files yes) (dnp no) (uuid "9d29cc0a-f714-58c9-8101-db2df5ec2d5f")
+(property "Reference" "J1" (at 210.82 54.61 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Value" "UART 3.3 V" (at 210.82 77.47 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify left)))
+(property "Footprint" "Board:Prog_Pads_1x04_P2.54mm" (at 218.44 66.04 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Datasheet" "" (at 218.44 66.04 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Description" "Pads for a 3.3 V USB-UART adapter: 3V3, GND, TX, RX of the module" (at 218.44 66.04 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(pin "1" (uuid "daa99c8e-e8a1-5095-8ee9-d4da7f080250"))
+(pin "3" (uuid "f1a34663-f7c1-5572-ba3d-4bd008ac86f3"))
+(pin "4" (uuid "59aaf6d5-aa22-5a2e-a8cc-8b8b893bdb80"))
+(pin "2" (uuid "de747700-7fc3-5ffa-9ba4-358e53a02c57"))
+(instances (project "BLE_Button" (path "/7b94afb5-ae38-538d-99ae-45f1d9940394" (reference "J1") (unit 1)))))
+(symbol (lib_id "Device:R") (at 179.07 63.5 90) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "f808247b-5b40-522c-85d6-a4b720c80a5d")
+(property "Reference" "R3" (at 175.26 60.96 90) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify right)))
+(property "Value" "1k" (at 180.34 60.96 90) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify right)))
+(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder" (at 179.07 63.5 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Datasheet" "" (at 179.07 63.5 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Description" "Resistor" (at 179.07 63.5 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "LCSC" "C17513" (at 179.07 63.5 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Assembly" "Hand" (at 179.07 63.5 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(pin "1" (uuid "fa26a1bf-e85e-5441-b90f-7048b6e91954"))
+(pin "2" (uuid "a79f79f0-8dda-54de-8cfc-a6c583dc9edc"))
+(instances (project "BLE_Button" (path "/7b94afb5-ae38-538d-99ae-45f1d9940394" (reference "R3") (unit 1)))))
+(symbol (lib_id "Device:R") (at 179.07 68.58 90) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "28678bef-43c3-531f-930d-6779f56c2780")
+(property "Reference" "R4" (at 175.26 66.04 90) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify right)))
+(property "Value" "1k" (at 180.34 66.04 90) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)) (justify right)))
+(property "Footprint" "Resistor_SMD:R_0805_2012Metric_Pad1.20x1.40mm_HandSolder" (at 179.07 68.58 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Datasheet" "" (at 179.07 68.58 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Description" "Resistor" (at 179.07 68.58 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "LCSC" "C17513" (at 179.07 68.58 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Assembly" "Hand" (at 179.07 68.58 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(pin "1" (uuid "5a24b43a-d861-5640-8417-538ecfd5bed3"))
+(pin "2" (uuid "0406e229-6b32-5c0c-97dd-c59c1428d0db"))
+(instances (project "BLE_Button" (path "/7b94afb5-ae38-538d-99ae-45f1d9940394" (reference "R4") (unit 1)))))
+(symbol (lib_id "power:VDD") (at 203.2 58.42 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "91f4abff-b1de-5c04-ac4e-61c8b4f1ddf0")
+(property "Reference" "#PWR12" (at 203.2 58.42 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Value" "VDD" (at 203.2 54.61 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Footprint" "" (at 203.2 58.42 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Datasheet" "" (at 203.2 58.42 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Description" "Power symbol creates a global label with name \"VDD\"" (at 203.2 58.42 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(pin "1" (uuid "5c1410cd-c661-55cc-a610-111ba54195c4"))
+(instances (project "BLE_Button" (path "/7b94afb5-ae38-538d-99ae-45f1d9940394" (reference "#PWR12") (unit 1)))))
+(symbol (lib_id "Board:GND") (at 203.2 73.66 0) (unit 1) (body_style 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (in_pos_files yes) (dnp no) (uuid "f34b5ee8-670d-5ba4-9970-2ac53eaf855c")
+(property "Reference" "#PWR13" (at 203.2 73.66 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Value" "GND" (at 203.2 77.47 0) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Footprint" "" (at 203.2 73.66 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Datasheet" "" (at 203.2 73.66 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(property "Description" "Power symbol creates a global label with name \"GND\", ground. Drawn like the Altium Bar power port" (at 203.2 73.66 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27))))
+(pin "1" (uuid "5796570e-19dc-5ad5-8c73-6eb7b695369a"))
+(instances (project "BLE_Button" (path "/7b94afb5-ae38-538d-99ae-45f1d9940394" (reference "#PWR13") (unit 1)))))
+(no_connect (at 142.24 83.82) (uuid "31f54650-3d41-5ee9-91d3-184ed5a52027"))
+(no_connect (at 142.24 86.36) (uuid "8544745a-e044-56a9-829f-4e6d22957054"))
+(no_connect (at 142.24 88.9) (uuid "a1f5b891-c9cb-5168-a71d-90a99d365d14"))
+(no_connect (at 142.24 91.44) (uuid "b256f150-a7a2-578e-bf0f-68f73fd94c6e"))
+(no_connect (at 142.24 93.98) (uuid "eb128952-3dae-5d24-a595-04423dba889b"))
+(no_connect (at 142.24 96.52) (uuid "c87c1897-3ab5-5b8f-9abc-87a737ecf620"))
+(no_connect (at 142.24 99.06) (uuid "11e21e38-9c76-5a56-a899-09ff204cc96c"))
+(no_connect (at 167.64 83.82) (uuid "e649bfe7-fdc7-5e6b-8e73-4bebb9fe5f3f"))
+(no_connect (at 167.64 86.36) (uuid "2e5d9e83-4ace-58e9-93c4-344e16f76c4a"))
+(no_connect (at 167.64 88.9) (uuid "67f0f863-a21e-5347-b78d-cb94c75ab950"))
+(no_connect (at 167.64 91.44) (uuid "47937147-ec17-501d-93a3-4bac26e09737"))
+(no_connect (at 167.64 93.98) (uuid "e504dd2d-e09d-5094-a7ae-7afeca77f470"))
+(no_connect (at 167.64 96.52) (uuid "b8b32fa4-5d95-5183-9fea-c2a0fdc80b61"))
+(no_connect (at 167.64 99.06) (uuid "04134d97-1a6c-5681-9172-90d02fad1b64"))
+(text "Power: CR2450 (3 V, about 620 mAh). Q1 protects against a reversed cell.\nC1, C2 supply the transmitter current, so an old or cold cell does not sag.\nRemove the cell while flashing, otherwise the programmer charges it." (exclude_from_sim no) (at 30.48 33.02 0) (effects (font (size 1.27 1.27)) (justify left top)) (uuid "fe4bd5b9-0ca9-55a1-a8f5-a863721310f0"))
+(text "The button wakes the module from Off mode (P15, falling edge).\nR1 is the pull-up, the internal one is not needed; no current at rest.\nC4 suppresses noise and contact bounce (R1·C4 = 10 ms)." (exclude_from_sim no) (at 78.74 107.95 0) (effects (font (size 1.27 1.27)) (justify left top)) (uuid "dfd0c7dd-e277-5429-8413-c26e851f8eb9"))
+(text "P14 (ADC) measures\nthe cell voltage through R5." (exclude_from_sim no) (at 116.84 50.8 0) (effects (font (size 1.27 1.27)) (justify left top)) (uuid "546956f2-1735-57af-8485-6bb58f6e1966"))
+(text "Flashing through J1: USB-UART adapter with 3.3 V levels.\nTX and RX are module pins: module TX goes to adapter RX.\nThe module has no reset pin: to reset, remove and reapply 3V3.\nR3, R4 keep the adapter from powering the module through RX and TX." (exclude_from_sim no) (at 175.26 33.02 0) (effects (font (size 1.27 1.27)) (justify left top)) (uuid "583df2ec-860c-5d95-94fa-f8bc1242217e"))
+(text "D1: short flash on each press." (exclude_from_sim no) (at 198.12 93.98 0) (effects (font (size 1.27 1.27)) (justify left top)) (uuid "5c949b77-ceec-5420-bffe-fb36f42cbbca"))
+(junction (at 35.56 71.12) (diameter 0) (color 0 0 0 0) (uuid "5ede0992-4e6f-5d4e-a31c-ea39e0308b2c"))
+(junction (at 64.77 63.5) (diameter 0) (color 0 0 0 0) (uuid "0e98b97e-da39-5a64-8029-ebcd37be0bf2"))
+(junction (at 73.66 63.5) (diameter 0) (color 0 0 0 0) (uuid "2f11c090-72c5-5a2a-83c0-afc22340e9bd"))
+(junction (at 86.36 63.5) (diameter 0) (color 0 0 0 0) (uuid "7d391df3-3764-5855-b7a2-3383027aad8e"))
+(junction (at 99.06 63.5) (diameter 0) (color 0 0 0 0) (uuid "b1573442-1f84-5ed0-a6af-b8effa6d0372"))
+(junction (at 104.14 78.74) (diameter 0) (color 0 0 0 0) (uuid "bb553e74-ca6f-5a6a-a830-c0b2dfcc291c"))
+(junction (at 107.95 63.5) (diameter 0) (color 0 0 0 0) (uuid "23db30ba-4b45-532c-ae66-24b6963c44b4"))
+(junction (at 119.38 63.5) (diameter 0) (color 0 0 0 0) (uuid "38506793-d7c3-5f3d-a284-65ceaea75abf"))
+(junction (at 119.38 78.74) (diameter 0) (color 0 0 0 0) (uuid "226c9a40-06a6-5f10-b388-88c526f55af0"))
+(junction (at 132.08 63.5) (diameter 0) (color 0 0 0 0) (uuid "6b8e11a9-4200-5708-883c-2914aa57c89b"))
+(wire (pts (xy 35.56 63.5) (xy 50.8 63.5)) (stroke (width 0) (type default)) (uuid "55ab195b-0d4c-578b-8b8e-a21ff852d3df"))
+(wire (pts (xy 35.56 71.12) (xy 27.94 71.12)) (stroke (width 0) (type default)) (uuid "458efe51-4c7b-5081-b06a-4ca754c8879f"))
+(wire (pts (xy 60.96 63.5) (xy 64.77 63.5)) (stroke (width 0) (type default)) (uuid "bc923233-a7c5-507c-8881-657c103c45da"))
+(wire (pts (xy 64.77 63.5) (xy 73.66 63.5)) (stroke (width 0) (type default)) (uuid "63fb8ada-4351-5c73-9680-26d7bc55055a"))
+(wire (pts (xy 73.66 63.5) (xy 86.36 63.5)) (stroke (width 0) (type default)) (uuid "77c1e3f7-d0f8-52b1-80ca-5920e5461c32"))
+(wire (pts (xy 86.36 63.5) (xy 99.06 63.5)) (stroke (width 0) (type default)) (uuid "5ab90869-313e-58b1-a118-f2e7d173d9a6"))
+(wire (pts (xy 99.06 63.5) (xy 107.95 63.5)) (stroke (width 0) (type default)) (uuid "932bc69c-3540-5224-8702-179c2233e992"))
+(wire (pts (xy 107.95 63.5) (xy 119.38 63.5)) (stroke (width 0) (type default)) (uuid "32ca4b7e-ed41-5076-9a67-a528e381b2c5"))
+(wire (pts (xy 119.38 63.5) (xy 132.08 63.5)) (stroke (width 0) (type default)) (uuid "98d74906-5613-5eec-a084-d40f7474906d"))
+(wire (pts (xy 132.08 63.5) (xy 142.24 63.5)) (stroke (width 0) (type default)) (uuid "2a9adc0d-d56e-5317-8596-dcb3038743d5"))
+(wire (pts (xy 132.08 63.5) (xy 132.08 64.77)) (stroke (width 0) (type default)) (uuid "2da6606c-3c7e-5145-ac49-8b464b08d5ab"))
+(wire (pts (xy 132.08 72.39) (xy 132.08 73.66)) (stroke (width 0) (type default)) (uuid "002d7f75-b1bf-5073-b4f1-9f3b5445e17a"))
+(wire (pts (xy 132.08 73.66) (xy 142.24 73.66)) (stroke (width 0) (type default)) (uuid "f2e28e04-6bc7-5950-9d12-7e4ee6fe3004"))
+(wire (pts (xy 119.38 63.5) (xy 119.38 67.31)) (stroke (width 0) (type default)) (uuid "9857b017-2261-5225-909f-660cb0106f3d"))
+(wire (pts (xy 119.38 74.93) (xy 119.38 78.74)) (stroke (width 0) (type default)) (uuid "a7c59c04-0380-569b-a87d-ea2c0cdd0eaa"))
+(wire (pts (xy 119.38 78.74) (xy 142.24 78.74)) (stroke (width 0) (type default)) (uuid "78c68087-9c36-575d-87cc-903e941da0a8"))
+(wire (pts (xy 119.38 78.74) (xy 104.14 78.74)) (stroke (width 0) (type default)) (uuid "7f22acc4-2f0d-5f52-910c-92e55829ced2"))
+(wire (pts (xy 104.14 78.74) (xy 88.9 78.74)) (stroke (width 0) (type default)) (uuid "4cb00343-79e5-5d08-8c76-2747b0897b38"))
+(wire (pts (xy 167.64 78.74) (xy 175.26 78.74)) (stroke (width 0) (type default)) (uuid "0d1c22b3-452f-5cda-aaf1-4a55d16b9dca"))
+(wire (pts (xy 182.88 78.74) (xy 193.04 78.74)) (stroke (width 0) (type default)) (uuid "269ade3c-bd2c-593f-a2f9-5d7abeb577b4"))
+(wire (pts (xy 193.04 78.74) (xy 193.04 80.01)) (stroke (width 0) (type default)) (uuid "38301182-4d01-5c97-bd71-2600bc8194e3"))
+(wire (pts (xy 167.64 63.5) (xy 175.26 63.5)) (stroke (width 0) (type default)) (uuid "f6dc6436-5917-56dc-8ad1-7cbac8909e7d"))
+(wire (pts (xy 182.88 63.5) (xy 208.28 63.5)) (stroke (width 0) (type default)) (uuid "4b618082-05f5-5a2e-b725-a8232115e186"))
+(wire (pts (xy 167.64 68.58) (xy 175.26 68.58)) (stroke (width 0) (type default)) (uuid "d0b52bea-f6de-5d24-97b3-a2c916b2ba6e"))
+(wire (pts (xy 182.88 68.58) (xy 208.28 68.58)) (stroke (width 0) (type default)) (uuid "871d84c9-97ec-5ac8-bad9-cc97be86e1ea"))
+(wire (pts (xy 208.28 58.42) (xy 203.2 58.42)) (stroke (width 0) (type default)) (uuid "c0d2b72b-d339-5cc4-8d68-7d9a4192118b"))
+(wire (pts (xy 208.28 73.66) (xy 203.2 73.66)) (stroke (width 0) (type default)) (uuid "29b000ea-c320-55ce-9159-30f40e08cb47"))
+(sheet_instances (path "/" (page "1"))) (embedded_fonts no))

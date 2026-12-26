@@ -1,0 +1,21 @@
+Reference,Qty per board,Order qty for 5 boards,Manufacturer,Manufacturer part number,Description,Supplier,Note
+U301,1,5,Espressif,ESP32-S31-WROOM-1-N16R16V,Wi-Fi/BLE/Bluetooth Classic module 16 MB flash 16 MB PSRAM,DigiKey,R111 R112 stay empty. Pads 54 and 55: solder through the 0.5 mm holes from side F. Solder before J403
+J102 option,1,0,Hanbo,MC-121-L100,USB-C host receptacle,LCSC C6332277,Not ordered. Not at DigiKey. Same as J101. Fit by hand only if needed
+U502,1,5,Texas Instruments,TPS565201DDCR,5 V buck converter SOT-23-6,DigiKey,
+U305,1,2,STMicroelectronics,LSM6DSLTR,Accelerometer and gyroscope LGA-14 2.5 x 3 mm,DigiKey,For two boards; the others work without it. Same pins and registers as LSM6DS3TR-C which DigiKey expects in May 2027
+L501,1,5,Eaton,HPAL1V0630-3R3-R,Inductor 3.3 uH 8.5 A 7.0 x 6.6 x 3.0 mm,DigiKey,Same pads as FXL0630. If sold out: Vishay IHLP2525CZER3R3M01 541-1009-1-ND
+D301,1,6,Kingbright,APTF1616LSEKJ3ZGKQBC,RGB LED 1.6 x 1.6 mm,DigiKey,Pinout differs from the JLCPCB part: see README. One spare
+D501,1,5,Shenzhen Slkormicro,SS34,Schottky diode 3 A 40 V SMA,DigiKey,
+D503,1,10,onsemi,MMSZ5V6T1G,Zener diode 5.6 V SOD-123,DigiKey,Replaces BZT52C5V6
+J303,1,5,JST,S3B-PH-SM4-TB,Header PH 3 pins side entry SMD,DigiKey,Clock ring
+J403,1,5,JST,SM04B-SRSS-TB,Header SH 4 pins side entry SMD,DigiKey,Microphone strip
+SW302 SW303,2,10,Same Sky,TS04-66-75-BK-160-SMT,Tact switch 6 x 6 mm height 7.5 mm,DigiKey,
+C502,1,5,TDK,C2012X5R1E685K125AC,Capacitor 6.8 uF 25 V 0805,DigiKey,Not recommended for new designs but in stock
+C409 C503 C504,3,20,Samsung Electro-Mechanics,CL05B104KB54PNC,Capacitor 100 nF 50 V X7R 0402,DigiKey,Five spares
+C505 C506 C509,3,15,Murata,GRM219R61C226ME15L,Capacitor 22 uF 16 V X5R 0805,DigiKey,About 25 uF for the three at 5 V. Two of them are not enough
+R504,1,10,Yageo,RC0402FR-0756KL,Resistor 56 k 1 % 0402,DigiKey,0.1 % in the schematic. 1 % gives 4.89 to 5.15 V
+R505,1,10,Yageo,RC0402FR-0710KL,Resistor 10 k 1 % 0402,DigiKey,0.1 % in the schematic
+Cable of the microphone strip,1,5,Adafruit,4209,Cable JST SH 4 pins 150 mm,DigiKey,Not soldered to the main board
+Cable of the clock ring,1,5,Adafruit,3894,Cable JST PH 3 pins 200 mm,DigiKey,Cut the sockets off
+J302 option,1,2,Sullins,GRPB051VWTC-RC,Pin header 1x05 1.27 mm SMD,DigiKey,For two boards. Fits pads 2 to 6; pad 1 (3.3 V) stays free. The 6-pin GRPB061VWTC-RC has its leads on the wrong sides
+Mate of J302,1,2,Sullins,LPPB051NFFN-RC,Socket 1x05 1.27 mm through hole,DigiKey,Solder the wires of the UART adapter to it

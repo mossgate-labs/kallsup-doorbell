@@ -1,0 +1,14 @@
+# KiCad backups, locks, caches and per-user project state
+*-backups/
+*.lck
+fp-info-cache
+_autosave-*
+*.kicad_prl
+
+# FreeCAD backups
+*.FCBak
+
+# Operating system files
+Thumbs.db
+desktop.ini
+.DS_Store
